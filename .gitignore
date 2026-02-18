@@ -3,6 +3,7 @@
 *.env
 .env.local
 .env.*
+!.env.example
 
 # Logs e runtime
 logs/
